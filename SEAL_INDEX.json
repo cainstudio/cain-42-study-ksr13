@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr13-true-bounded-rsi-2026-12-01": {
+   "seal_label": "OMEGA-000001618",
+   "seal_number": 1618,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "5e9e03ba10853244e18f3e69d22cd42ad0997c749d3458d5ccdc646682b6c22d",
+   "verifier": "verify_ksr13_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_293fc3dd9ec440e58eae2621",
+   "sealed_at": "2026-12-02T00:16:48Z",
+   "bundle": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/"
+  }
+ }
+}
